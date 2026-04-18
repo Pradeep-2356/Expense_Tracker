@@ -1,0 +1,52 @@
+# =========================
+# Android
+# =========================
+*.apk
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+
+# Keystore
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Generated files
+bin/
+gen/
+out/
+
+# NDK
+.externalNativeBuild/
+
+# Caches
+.cxx/
+
+# Firebase (if added later)
+google-services.json
+
+# Misc
+*.orig
